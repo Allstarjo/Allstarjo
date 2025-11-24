@@ -1,51 +1,51 @@
-# Hey, je suis Jonathan ! 👋
+# Hey, I'm Jonathan! 👋
 
-🎓 **Bachelor IA & Big Data** | 💻 **Développeur Full-Stack** | 🔐 **Security+ en cours**
+🎓 **Bachelor's in AI & Big Data** | 💻 **Full-Stack Developer** | 🔐 **Security+ in Progress**
 
-Développeur passionné basé à Lyon, spécialisé en développement web et intelligence artificielle. J'aime créer des solutions techniques innovantes et relever des défis complexes.
+Passionate developer based in Lyon, France, specializing in web development and artificial intelligence. I love building innovative technical solutions and tackling complex challenges.
 
-## 🚀 Projets en production
+## 🚀 Live Projects
 
-- **[Site de scouting football](https://tomchscout.fr)** - Application web full-stack pour le scouting de joueurs
+- **[Football Scouting Website](https://tomchscout.fr)** - Full-stack web application for player scouting
   - React • Flask • MySQL
-  - Base de données complète avec rapports d'équipes et joueurs
+  - Complete database with team and player reports
 
-## 🛠️ Stack technique
+## 🛠️ Tech Stack
 
-**Langages**  
+**Languages**  
 `Python` `JavaScript` `C#` `C` `C++`
 
-**Web**  
+**Web Development**  
 `React` `Flask` `HTML5` `CSS3` `REST API`
 
-**Data & IA**  
+**Data & AI**  
 `Machine Learning` `Big Data` `SQL` `MySQL`
 
-**Systèmes & Outils**  
+**Systems & Tools**  
 `Linux` `Windows` `Git/GitHub` `VS Code` `TCP/IP`
 
-## 📊 Stats GitHub
+## 📊 GitHub Stats
 
 ![Jonathan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Allstarjo&show_icons=true&theme=radical)
 
-## 🎯 Actuellement
+## 🎯 Currently
 
-- 🔐 Préparation de la certification **CompTIA Security+**
-- 💼 Recherche d'opportunités en **développement** et **cybersécurité**
-- 📚 Apprentissage continu en DevOps et Cloud
+- 🔐 Preparing for **CompTIA Security+** certification
+- 💼 Seeking opportunities in **software development** and **cybersecurity**
+- 📚 Continuous learning in DevOps and Cloud technologies
 
-## 📫 Me contacter
+## 📫 Get in Touch
 
 - 📧 Email: jonathamon00@gmail.com
-- 💼 [CV disponible](https://github.com/Allstarjo)
+- 💼 [Resume available](https://github.com/Allstarjo)
 - 🌍 Lyon, France
 
-## 💡 Fun facts
+## 💡 Fun Facts
 
-- ⚽ Joueur de football en Régional 2
-- 🏆 Participant actif aux hackathons
-- 🌐 Quadrilingue : Italien (natif), Français (bilingue), Anglais (B2/C1), Espagnol (A2)
+- ⚽ Regional 2 football player
+- 🏆 Active hackathon participant
+- 🌐 Multilingual: Italian (native), French (bilingual), English (B2/C1), Spanish (A2)
 
 ---
 
-⭐️ N'hésite pas à explorer mes projets et à me contacter pour collaborer !
+⭐️ Feel free to explore my projects and reach out for collaboration!
